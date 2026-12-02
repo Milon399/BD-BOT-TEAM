@@ -1,8 +1,8 @@
-<img src="https://i.imgur.com/NrRtvWM.gif" alt="banner">
+<img src="https://files.catbox.moe/srjrjn.jpg" alt="banner">
 <h1 align="center"><img src="./dashboard/images/logo-non-bg.png" width="22px">   𝑩𝑫 𝑩𝑶𝑻 𝑻𝑬𝑨𝑴</h1>
 <!-- Github README -->
 
-<p align="center"><img src="https://img.shields.io/badge/I Am milon from %20BANGLADESHI- NOOB PROGRAMMER-green?colorA=%23ff0000&colorB=%23017e40&style=flat-square">
+<p align="center"><img src="https://img.shields.io/badge/I Am milon from %20Kurigram- Bangladesh-green?colorA=%23ff0000&colorB=%23017e40&style=flat-square">
 
 </i></b></h3>
 <h3 align="center">
